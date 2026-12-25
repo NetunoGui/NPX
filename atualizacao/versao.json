@@ -1,7 +1,7 @@
 {
- "versao": "0.41",
- "arquivo": "NPX-0.41.exe",
+ "versao": "0.42",
+ "arquivo": "NPX-0.42.exe",
  "tamanho": 13321216,
- "sha256": "38fdb143ae56d3781e688cd259fafca38389ea85027615250ad1f0eab7e19132",
- "novidades": "Carga mais precisa, principalmente carregando\nA animação de abertura toca só na primeira vez"
+ "sha256": "cb21146ca82e56039d19335482cadd3def67d8abd24abafd842c31a20bbd8e6e",
+ "novidades": "Correção: parou de gravar no registro à toa quando o microfone está no cabo"
 }
