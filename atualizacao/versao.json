@@ -1,7 +1,7 @@
 {
- "versao": "0.38",
- "arquivo": "NPX-0.38.exe",
- "tamanho": 13344256,
- "sha256": "c7cb451743f3f6226ef7855824c7a99c25bd34dfaacf4c1f73b3a4df72056e0d",
- "novidades": "Versão só para testar a atualização\nNada mudou no app desde a 0.37"
+ "versao": "0.39",
+ "arquivo": "NPX-0.39.exe",
+ "tamanho": 13343744,
+ "sha256": "5f95f3b2ca687a15172f6d313967d29298d2a29dda8f3161be2866a2c42eed3f",
+ "novidades": "Botão de atualizar no menu, só quando tem versão nova\nBarra com os botões do seu controle, que some no mouse\nAbas e páginas separadas para navegar pelo controle"
 }
