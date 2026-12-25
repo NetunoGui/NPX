@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NPX: seu controle no PC</title>
+<meta name="description" content="App grátis para Windows que mostra a bateria, testa os botões e ajusta luz, gatilhos e vibração dos controles de PlayStation e Xbox.">
+<link rel="icon" href="img/icone.png">
+<style>
+:root{--fundo:#070910;--placa:#10131f;--borda:#262c40;--texto:#f1f4ff;--fraco:#a6afcc;--azul:#2f7dff;--verde:#25b35a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--fundo);color:var(--texto);font:17px/1.6 "Segoe UI Variable","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.largura{max-width:1120px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:center;gap:12px;padding:22px 0;font-weight:600;font-size:19px}
+header img{width:38px;height:38px;border-radius:10px}
+.topo{position:relative;padding-bottom:88px}
+.topo::before{content:"";position:absolute;top:-40px;bottom:0;left:50%;width:100vw;transform:translateX(-50%);z-index:-1;background:radial-gradient(620px 420px at 68% 48%,rgba(47,125,255,.30),transparent 70%),radial-gradient(520px 380px at 84% 70%,rgba(37,179,90,.18),transparent 70%)}
+.duas{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;padding-top:36px}
+h1{font-size:clamp(38px,5.2vw,62px);line-height:1.06;letter-spacing:-.025em;font-weight:650;text-wrap:balance}
+.topo p{color:var(--fraco);font-size:19px;margin:22px 0 30px;max-width:30em}
+.botao{display:inline-flex;align-items:center;min-height:54px;padding:0 28px;border-radius:27px;background:linear-gradient(135deg,#4fb4ff,#2378ff 45%,#1748e8);color:#fff;font-weight:600;text-decoration:none;transition:transform .15s,box-shadow .15s;box-shadow:0 8px 30px rgba(35,120,255,.35)}
+.botao:hover{transform:translateY(-2px);box-shadow:0 12px 38px rgba(35,120,255,.5)}
+.botao:focus-visible{outline:3px solid #9cc6ff;outline-offset:3px}
+.nota{display:block;margin-top:14px;color:var(--fraco);font-size:15px}
+.janela{width:100%;height:auto;display:block;border-radius:20px;border:1px solid var(--borda);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+section{padding:72px 0;border-top:1px solid #171b2a}
+h2{font-size:clamp(27px,3.2vw,38px);line-height:1.15;letter-spacing:-.02em;font-weight:620;margin-bottom:14px;text-wrap:balance}
+section p{color:var(--fraco);max-width:34em}
+.lado{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.lado+.lado{margin-top:80px}
+.lado.troca>:first-child{order:2}
+ul{list-style:none;padding:0;margin-top:20px}
+li{padding:10px 0;border-bottom:1px solid #171b2a;color:var(--fraco)}
+li b{color:var(--texto);font-weight:600}
+.tabela{overflow-x:auto;margin-top:26px}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{text-align:left;padding:14px 16px 14px 0;border-bottom:1px solid #1c2133}
+th{font-weight:600;color:var(--fraco);font-size:15px}
+td:first-child{font-weight:600}
+.ps{color:#79b0ff}.xb{color:#5fd68a}
+ol{padding-left:22px;color:var(--fraco);margin-top:16px}
+ol li{border:0;padding:6px 0}
+footer{padding:36px 0 56px;border-top:1px solid #171b2a;color:var(--fraco);font-size:14.5px}
+@media(max-width:820px){.duas,.lado{grid-template-columns:1fr;gap:36px}.lado.troca>:first-child{order:0}section{padding:52px 0}.topo{padding-bottom:56px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="largura">
+  <div class="topo">
+    <header><img src="img/icone.png" alt="">NPX</header>
+    <div class="duas">
+      <div>
+        <h1>Seu controle, do jeito certo no PC</h1>
+        <p>Veja a bateria, teste cada botão e ajuste luz, gatilhos, vibração e som dos controles de PlayStation e Xbox.</p>
+        <a class="botao" id="baixar" href="baixar/NPX-0.35.zip">Baixar para Windows</a>
+        <span class="nota">Versão <span id="versao">0.35</span>, grátis, para Windows 10 e 11</span>
+      </div>
+      <img class="janela" src="img/inicio.png" width="797" height="797" alt="Tela inicial do NPX com um DualSense conectado e a bateria em 64%">
+    </div>
+  </div>
+
+  <section>
+    <div class="lado">
+      <div>
+        <h2>Bateria sem sair do jogo</h2>
+        <p>Aperte L1 + R1 + Select, ou LB + RB + Select, e a carga aparece no alto da tela. O app também avisa quando está acabando e quando terminou de carregar.</p>
+      </div>
+      <img class="janela" src="img/hud.png" width="912" height="180" style="border:0;box-shadow:none" alt="Aviso pequeno com a foto do controle, 64% de bateria e a hora">
+    </div>
+    <div class="lado troca">
+      <div>
+        <h2>Teste botão por botão</h2>
+        <p>Cada botão acende no formato original do seu controle, com a posição exata dos analógicos e a pressão dos gatilhos.</p>
+      </div>
+      <img class="janela" src="img/teste.png" width="797" height="797" loading="lazy" alt="Aba Teste com os botões de um controle de Xbox">
+    </div>
+  </section>
+
+  <section>
+    <h2>O que funciona em cada controle</h2>
+    <div class="tabela"><table>
+      <tr><th>Controle</th><th>Bateria e avisos</th><th>Teste e vibração</th><th>Luz</th><th>Gatilhos</th><th>Som e microfone</th></tr>
+      <tr><td class="ps">PS5</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td></tr>
+      <tr><td class="ps">PS4</td><td>Sim</td><td>Sim</td><td>Sim</td><td style="color:#7d86a6">Não</td><td>Pelo cabo</td></tr>
+      <tr><td class="xb">Xbox Series e One</td><td>Sim</td><td>Sim</td><td style="color:#7d86a6">Não</td><td style="color:#7d86a6">Não</td><td style="color:#7d86a6">Não</td></tr>
+      <tr><td class="xb">Xbox 360</td><td>Se o controle informar</td><td>Sim</td><td style="color:#7d86a6">Não</td><td style="color:#7d86a6">Não</td><td style="color:#7d86a6">Não</td></tr>
+      <tr><td class="xb">8BitDo e outros no modo Xbox</td><td>Se o controle informar</td><td>Sim</td><td style="color:#7d86a6">Não</td><td style="color:#7d86a6">Não</td><td style="color:#7d86a6">Não</td></tr>
+    </table></div>
+  </section>
+
+  <section>
+    <div class="lado" style="align-items:start">
+      <div>
+        <h2>Como instalar</h2>
+        <ol><li>Baixe o arquivo e extraia em uma pasta sua, como Documentos.</li><li>Abra o NPX.exe. Se o Windows avisar que não conhece o app, é porque ele ainda não tem assinatura digital.</li><li>Conecte o controle pelo cabo, Bluetooth ou receptor.</li></ol>
+        <p style="margin-top:16px">Quando sair uma versão nova, o próprio NPX mostra o botão Atualizar.</p>
+      </div>
+      <div>
+        <h2>Novidades da versão <span id="versao2">0.35</span></h2>
+        <ul id="novidades"><li>Use o app inteiro pelo controle, com as dicas dos botões certos</li><li>Atualização dentro do próprio app</li><li>Aba Áudio com o microfone do controle</li></ul>
+      </div>
+    </div>
+  </section>
+  <footer>NPX é um projeto independente, sem ligação com a Sony ou a Microsoft. PlayStation, DualSense, DualShock e Xbox são marcas dos seus donos.</footer>
+</div>
+</body>
+</html>
