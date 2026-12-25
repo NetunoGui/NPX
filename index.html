@@ -41,9 +41,9 @@ th{font-weight:600;color:var(--fraco);font-size:15px}
 td:first-child{font-weight:600}
 .ps{color:#79b0ff}.xb{color:#5fd68a}
 ol{padding-left:22px;color:var(--fraco);margin-top:16px}
-ol li{border:0;padding:6px 0}
+ol li{border:0;padding:6px 0}ol b{color:var(--texto);font-weight:600}h3{font-size:20px;font-weight:600}dl{margin-top:26px}dl div{display:grid;grid-template-columns:300px 1fr;gap:24px;padding:16px 0;border-bottom:1px solid #1c2133}dt{font-weight:600}dd{margin:0;color:var(--fraco)}
 footer{padding:36px 0 56px;border-top:1px solid #171b2a;color:var(--fraco);font-size:14.5px}
-@media(max-width:820px){.duas,.lado{grid-template-columns:1fr;gap:36px}.lado.troca>:first-child{order:0}section{padding:52px 0}.topo{padding-bottom:56px}}
+@media(max-width:820px){dl div{grid-template-columns:1fr;gap:4px}.duas,.lado{grid-template-columns:1fr;gap:36px}.lado.troca>:first-child{order:0}section{padding:52px 0}.topo{padding-bottom:56px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -55,8 +55,8 @@ footer{padding:36px 0 56px;border-top:1px solid #171b2a;color:var(--fraco);font-
       <div>
         <h1>Seu controle, do jeito certo no PC</h1>
         <p>Veja a bateria, teste cada botão e ajuste luz, gatilhos, vibração e som dos controles de PlayStation e Xbox.</p>
-        <a class="botao" id="baixar" href="baixar/NPX-0.35.zip">Baixar para Windows</a>
-        <span class="nota">Versão <span id="versao">0.35</span>, grátis, para Windows 10 e 11</span>
+        <a class="botao" id="baixar" href="baixar/NPX-Launcher.zip">Baixar para Windows</a>
+        <span class="nota">Versão <span id="versao">0.36</span>, grátis, para Windows 10 e 11.<br>Prefere sem launcher? <a href="baixar/NPX-0.36.zip">Baixe só o app</a>.</span>
       </div>
       <img class="janela" src="img/inicio.png" width="797" height="797" alt="Tela inicial do NPX com um DualSense conectado e a bateria em 64%">
     </div>
@@ -80,6 +80,16 @@ footer{padding:36px 0 56px;border-top:1px solid #171b2a;color:var(--fraco);font-
   </section>
 
   <section>
+    <div class="lado">
+      <div>
+        <h2>Baixe uma vez só</h2>
+        <p>O NPX Launcher instala o app, avisa quando sai versão nova e atualiza com um clique. Se já está tudo em dia, é só apertar Iniciar.</p>
+      </div>
+      <img class="janela" src="img/launcher.png" width="980" height="560" loading="lazy" alt="NPX Launcher com a foto de um controle, as novidades e o botão Instalar">
+    </div>
+  </section>
+
+  <section>
     <h2>O que funciona em cada controle</h2>
     <div class="tabela"><table>
       <tr><th>Controle</th><th>Bateria e avisos</th><th>Teste e vibração</th><th>Luz</th><th>Gatilhos</th><th>Som e microfone</th></tr>
@@ -92,15 +102,51 @@ footer{padding:36px 0 56px;border-top:1px solid #171b2a;color:var(--fraco);font-
   </section>
 
   <section>
+    <h2>Funciona com os seus jogos</h2>
+    <p>O NPX conversa direto com o controle, então não importa de onde o jogo veio. Ele só não transforma um controle de PlayStation em Xbox: isso quem faz é a Steam.</p>
+    <dl>
+      <div><dt>Jogos da Steam</dt><dd>Abra normalmente. Se o jogo não reconhecer seu controle de PlayStation, ligue o Steam Input nas propriedades dele, em Controle.</dd></div>
+      <div><dt>Epic, GOG e outros fora da Steam</dt><dd>Também funcionam. Se o jogo só entende controle de Xbox, adicione ele na Steam como "jogo não Steam" e abra por lá.</dd></div>
+      <div><dt>Emuladores</dt><dd>Bateria, avisos e som no fone continuam funcionando com o emulador aberto.</dd></div>
+      <div><dt>Bateria por cima do jogo</dt><dd>Use o jogo em "janela sem borda". Em tela cheia exclusiva o aviso pode não aparecer.</dd></div>
+      <div><dt>DS4Windows</dt><dd>Se o NPX disser que não consegue acessar o controle, feche o DS4Windows e reconecte.</dd></div>
+    </dl>
+  </section>
+
+  <section id="larp">
+    <h2>LARP: como ouvir no fone do controle</h2>
+    <p>O LARP manda a vibração do PS5 pelo mesmo caminho do som. No Bluetooth, os dois brigam e o fone fica mudo. Desligando o haptics, o som volta.</p>
+    <div class="lado" style="align-items:start;margin-top:30px">
+      <div>
+        <h3>Jogando no Bluetooth</h3>
+        <ol>
+          <li>Conecte o controle, coloque o fone nele e abra o NPX.</li>
+          <li>No launcher do LarpMoreBetter, abra os controles e desligue <b>DualSense haptics</b>.</li>
+          <li>Abra o jogo. O som sai no fone, e a vibração fica mais simples.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Quer manter o haptics?</h3>
+        <ol>
+          <li>Conecte o controle pelo cabo, já com o fone.</li>
+          <li>No NPX, na aba Áudio, escolha <b>Só cabo</b> e espere uns 5 segundos.</li>
+          <li>Só depois abra o jogo.</li>
+        </ol>
+      </div>
+    </div>
+    <p class="nota">Nomes do menu na versão 0.8.1 do LarpMoreBetter. O NPX não tem ligação com a Rockstar nem com o LARP, e aqui não há arquivos do jogo.</p>
+  </section>
+
+  <section>
     <div class="lado" style="align-items:start">
       <div>
         <h2>Como instalar</h2>
-        <ol><li>Baixe o arquivo e extraia em uma pasta sua, como Documentos.</li><li>Abra o NPX.exe. Se o Windows avisar que não conhece o app, é porque ele ainda não tem assinatura digital.</li><li>Conecte o controle pelo cabo, Bluetooth ou receptor.</li></ol>
-        <p style="margin-top:16px">Quando sair uma versão nova, o próprio NPX mostra o botão Atualizar.</p>
+        <ol><li>Baixe e extraia o arquivo.</li><li>Abra o NPX Launcher e clique em Instalar. Se o Windows avisar que não conhece o app, é porque ele ainda não tem assinatura digital.</li><li>Conecte o controle pelo cabo, Bluetooth ou receptor.</li></ol>
+        <p style="margin-top:16px">Depois é só abrir pelo launcher. Ele mostra quando tem versão nova.</p>
       </div>
       <div>
-        <h2>Novidades da versão <span id="versao2">0.35</span></h2>
-        <ul id="novidades"><li>Use o app inteiro pelo controle, com as dicas dos botões certos</li><li>Atualização dentro do próprio app</li><li>Aba Áudio com o microfone do controle</li></ul>
+        <h2>Novidades da versão <span id="versao2">0.36</span></h2>
+        <ul id="novidades"><li>Launcher novo: abre o NPX e avisa quando sai versão</li><li>Dica na tela quando o jogo briga com o som do fone</li><li>Use o app inteiro pelo controle</li><li>Aba Áudio com o microfone do controle</li></ul>
       </div>
     </div>
   </section>

@@ -1,7 +1,11 @@
 {
- "versao": "0.35",
- "arquivo": "NPX-0.35.exe",
- "tamanho": 13330432,
- "sha256": "170ab9a5701194102f82fcd8d973f8edda86c8abb9dad6fe20aab07e8af0fece",
- "novidades": "Use o app inteiro pelo controle, com as dicas dos botões certos\nAtualização dentro do próprio app\nAba Áudio com o microfone do controle"
+ "versao": "0.36",
+ "arquivo": "NPX-0.36.exe",
+ "tamanho": 13334528,
+ "sha256": "17c3ec4924fc803d8f967c9e39a6e71a0a9bd7a4fd1c16cad6eead163e235e6e",
+ "novidades": "Launcher novo: abre o NPX e avisa quando sai versão\nDica na tela quando o jogo briga com o som do fone\nUse o app inteiro pelo controle\nAba Áudio com o microfone do controle",
+ "lancador_versao": "1.0",
+ "lancador_arquivo": "NPX-Launcher-1.0.exe",
+ "lancador_tamanho": 4746752,
+ "lancador_sha256": "77f0891e12ea80759ae2006d87590a229de3cbf558d4dcfc52726ee2d5465511"
 }
