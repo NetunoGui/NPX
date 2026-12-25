@@ -1,7 +1,7 @@
 {
- "versao": "0.39",
- "arquivo": "NPX-0.39.exe",
- "tamanho": 13343744,
- "sha256": "5f95f3b2ca687a15172f6d313967d29298d2a29dda8f3161be2866a2c42eed3f",
- "novidades": "Botão de atualizar no menu, só quando tem versão nova\nBarra com os botões do seu controle, que some no mouse\nAbas e páginas separadas para navegar pelo controle"
+ "versao": "0.40",
+ "arquivo": "NPX-0.40.exe",
+ "tamanho": 13317632,
+ "sha256": "bdc9a8c33857cab8682d72cd385ac166a72915357bddc565586933d5b19e57ea",
+ "novidades": "O app voltou a ser só no mouse e teclado\nAba Versão no fim das configurações"
 }
