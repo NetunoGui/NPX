@@ -1,7 +1,7 @@
 {
- "versao": "0.40",
- "arquivo": "NPX-0.40.exe",
- "tamanho": 13317632,
- "sha256": "bdc9a8c33857cab8682d72cd385ac166a72915357bddc565586933d5b19e57ea",
- "novidades": "O app voltou a ser só no mouse e teclado\nAba Versão no fim das configurações"
+ "versao": "0.41",
+ "arquivo": "NPX-0.41.exe",
+ "tamanho": 13321216,
+ "sha256": "38fdb143ae56d3781e688cd259fafca38389ea85027615250ad1f0eab7e19132",
+ "novidades": "Carga mais precisa, principalmente carregando\nA animação de abertura toca só na primeira vez"
 }
