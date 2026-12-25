@@ -1,7 +1,7 @@
 {
- "versao": "0.37",
- "arquivo": "NPX-0.37.exe",
+ "versao": "0.38",
+ "arquivo": "NPX-0.38.exe",
  "tamanho": 13344256,
- "sha256": "ad429bb715856f2e7fa9bee7e707aca7b48894f81157a5e2da985dd5e65a19f7",
- "novidades": "Tela de abertura com as novidades, Iniciar e Atualizar\nDica na tela quando o jogo briga com o som do fone\nUse o app inteiro pelo controle"
+ "sha256": "c7cb451743f3f6226ef7855824c7a99c25bd34dfaacf4c1f73b3a4df72056e0d",
+ "novidades": "Versão só para testar a atualização\nNada mudou no app desde a 0.37"
 }
